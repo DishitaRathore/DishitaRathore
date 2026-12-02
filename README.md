@@ -1,378 +1,202 @@
-<!-- =========================
-     HERO SECTION
-========================= -->
+<!-- =========================================================
+     HEADER
+========================================================= -->
 
 <p align="center">
-  <img src="./assets/github-banner.svg" width="100%" alt="Dishita Rathore - AI ML Developer"/>
+  <img src="./assets/banner.svg" width="100%" alt="Dishita Rathore"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=750&lines=AI%2FML+Developer;Deep+Learning+Explorer;Computer+Vision+Enthusiast;Building+GPT+from+Scratch;Exploring+Transformers+%26+LLMs" alt="Typing SVG"/>
-</p>
 
-<p align="center">
-  <b>Building intelligence, one model at a time.</b>
-</p>
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 
-<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
   <a href="https://github.com/DishitaRathore">
-    <img src="https://img.shields.io/github/followers/DishitaRathore?label=Followers&style=for-the-badge&logo=github&logoColor=white" alt="GitHub followers"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://github.com/DishitaRathore?tab=repositories">
-    <img src="https://img.shields.io/github/stars/DishitaRathore?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=white" alt="GitHub stars"/>
-  </a>
+
 </p>
 
----
 
-<!-- =========================
+<!-- =========================================================
      ABOUT ME
-========================= -->
+========================================================= -->
 
-## ✦ About Me
+## About Me
 
-Hi! I'm **Dishita Rathore**, a Computer Science student interested in building intelligent systems and understanding what happens **under the hood**.
+Hi, I'm **Dishita Rathore**, a Computer Science student interested in
+**Artificial Intelligence, Machine Learning and Deep Learning**.
 
-I'm especially interested in:
+I enjoy building practical AI systems and understanding how they work
+under the hood — from neural networks and computer vision models to
+transformers and language models.
 
-- 🧠 Machine Learning & Deep Learning
-- 👁️ Computer Vision
-- 🤖 Generative AI & LLMs
-- 🔬 Neural Network architectures
-- ⚙️ Building AI-powered applications
+Currently, I'm exploring **Generative AI, LLM architectures,
+transformers and model training**, while continuing to build
+real-world software and AI projects.
 
-I enjoy taking an idea, understanding the underlying concepts, and turning it into something that actually works.
+I like turning ideas into working systems, experimenting with new
+technologies, and continuously improving the way I build.
 
----
 
-<!-- =========================
-     WHAT I BUILD
-========================= -->
+<!-- =========================================================
+     PROJECTS
+========================================================= -->
 
-## ✦ What I Build
-
-<table>
-<tr>
-<td width="50%">
-
-### 🧠 Intelligent Systems
-
-Machine learning and deep learning systems that learn patterns from real-world data.
-
-</td>
-
-<td width="50%">
-
-### 👁️ Computer Vision
-
-Vision pipelines using CNNs, MediaPipe and temporal models for real-world applications.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🤖 Generative AI
-
-Exploring Transformers, tokenization, attention mechanisms and language models.
-
-</td>
-
-<td width="50%">
-
-### ⚙️ AI Applications
-
-Turning machine learning models into usable applications, APIs and systems.
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- =========================
-     TECH STACK
-========================= -->
-
-## 🛠️ Technical Toolkit
-
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,sql" alt="Languages"/>
-</p>
-
-### AI / ML
-
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="AI ML technologies"/>
-</p>
-
-### Backend & Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,git,github,vscode,mysql" alt="Development technologies"/>
-</p>
-
----
-
-<!-- =========================
-     CURRENTLY LEARNING
-========================= -->
-
-## 🌱 Currently Learning
-
-```text
-Python
-   │
-   ▼
-Machine Learning
-   │
-   ▼
-Deep Learning
-   │
-   ▼
-Computer Vision
-   │
-   ▼
-Transformers
-   │
-   ▼
-LLMs
-   │
-   ▼
-AI Systems
-```
-
-### 🔍 Current Focus
-
-```text
-✓ Transformer Architecture
-✓ Self-Attention
-✓ Causal Masking
-✓ Multi-Head Attention
-
-→ BPE Tokenization
-→ Temperature Sampling
-→ Top-k / Top-p Sampling
-→ Fine-tuning
-→ RAG
-```
-
----
-
-<!-- =========================
-     FEATURED PROJECTS
-========================= -->
-
-## 🚀 Featured Projects
+## Projects
 
 ### 🧠 Mini GPT From Scratch
 
-> Understanding Transformers by building a language model from the ground up.
+A small GPT-style language model built from scratch to understand
+how modern language models work internally.
 
-**Stack:** Python • PyTorch • Transformers
+**Technologies:** Python • PyTorch • Transformers
 
 **Exploring:**
+- Tokenization
+- Embeddings
+- Self-Attention
+- Multi-Head Attention
+- Causal Masking
+- Transformer Blocks
+- Text Generation
 
-- Token embeddings
-- Positional information
-- Scaled dot-product attention
-- Multi-head self-attention
-- Causal masking
-- Transformer blocks
-- Autoregressive text generation
+**Repository:**  
+[View Mini GPT →](https://github.com/DishitaRathore/mini-gpt-from-scratch)
 
-🔗 [View Repository →](https://github.com/DishitaRathore/mini-gpt-from-scratch)
 
 ---
 
 ### 🦾 Human Fall Detection
 
-> Detecting human falls from real-world motion information using computer vision and temporal modeling.
+A computer vision and deep learning project designed to identify
+whether a person is falling or performing a normal daily activity.
 
-**Stack:** Python • MediaPipe • LSTM • Computer Vision
+**Technologies:** Python • MediaPipe • LSTM • Computer Vision
+
+**Pipeline:**
 
 ```text
-Camera / Sensor Input
-        │
-        ▼
- Human Pose Extraction
-        │
-        ▼
- Feature Sequence
-        │
-        ▼
-       LSTM
-        │
-        ▼
- ┌───────────────┐
- │ Fall / Normal │
- └───────────────┘
+Camera / Input
+      ↓
+Pose Extraction
+      ↓
+Feature Extraction
+      ↓
+Temporal Sequence
+      ↓
+     LSTM
+      ↓
+Fall / Normal Activity
 ```
 
-🔗 [View Repository →](https://github.com/DishitaRathore/Human-Fall-Detection)
+**Repository:**  
+[View Human Fall Detection →](https://github.com/DishitaRathore/Human-Fall-Detection)
 
----
-
-### 🎓 CampusFlow
-
-> A software system designed to simplify and organize campus workflows.
-
-**Focus:** Backend development • APIs • Application architecture
-
-🔗 [View Repository →](https://github.com/DishitaRathore)
 
 ---
 
 ### 🎤 Voice Viva Coach
 
-> An AI-oriented application designed to help students practice technical viva questions using voice interaction.
+An AI-oriented application designed to help students practice
+technical viva questions through an interactive voice-based system.
 
-**Focus:** AI applications • APIs • Speech interaction
+**Technologies:** Python • AI • APIs • Application Development
 
-🔗 [View Repository →](https://github.com/DishitaRathore)
+**Repository:**  
+[View Project →](https://github.com/DishitaRathore)
+
+
+---
+
+### 🎓 CampusFlow
+
+A software application designed to simplify and organize
+campus-related workflows.
+
+**Focus:** Backend Development • APIs • Software Architecture
+
+**Repository:**  
+[View Project →](https://github.com/DishitaRathore)
+
 
 ---
 
 ### 🐾 Wildlife Classification
 
-> Video classification using spatial and temporal deep learning.
+A deep learning project for classifying wildlife using visual
+features extracted from video.
 
-**Architecture:**
+**Technologies:** CNN • LSTM • Computer Vision • Deep Learning
+
+**Pipeline:**
 
 ```text
 Video
-  │
-  ▼
+  ↓
 Frame Extraction
-  │
-  ▼
+  ↓
 CNN Feature Extraction
-  │
-  ▼
-Feature Sequence
-  │
-  ▼
+  ↓
+Temporal Sequence
+  ↓
 LSTM
-  │
-  ▼
-Animal Class
+  ↓
+Classification
 ```
 
-🔗 [View Repository →](https://github.com/DishitaRathore)
+**Repository:**  
+[View Project →](https://github.com/DishitaRathore)
 
----
 
-<!-- =========================
-     GITHUB STATS
-========================= -->
+<!-- =========================================================
+     TECHNICAL SKILLS
+========================================================= -->
 
-## 📊 GitHub Journey
+## Technical Skills
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,sql" alt="Programming languages"/>
+</p>
+
+### Machine Learning & AI
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="AI and ML technologies"/>
+</p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,git,github,vscode" alt="Development tools"/>
+</p>
+
+
+<!-- =========================================================
+     SMALL ANIMATION
+========================================================= -->
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=DishitaRathore&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true&theme=tokyonight"
-    height="170"
-    alt="GitHub statistics"
-  />
-
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=DishitaRathore&layout=compact&hide_border=true&langs_count=8&theme=tokyonight"
-    height="170"
-    alt="Top languages"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+%7C+Learning+%7C+Experimenting+%7C+Improving"
+    alt="Animated tagline"
   />
 </p>
 
----
 
-<!-- =========================
-     STREAK
-========================= -->
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=DishitaRathore&theme=tokyonight&hide_border=true"
-    alt="GitHub contribution streak"
-  />
-</p>
-
----
-
-<!-- =========================
-     CONTRIBUTION SNAKE
-========================= -->
-
-## 🐍 My Contribution Graph
+<!-- =========================================================
+     FOOTER
+========================================================= -->
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/DishitaRathore/DishitaRathore/output/github-contribution-grid-snake.svg"
-    alt="GitHub contribution snake"
-  />
-</p>
-
----
-
-<!-- =========================
-     BEYOND CODE
-========================= -->
-
-## 🎨 Beyond Code
-
-When I'm not building models, I'm usually sketching, experimenting with pen art, or trying to turn another random idea into something real.
-
-> **Part engineer. Part artist. Always curious.**
-
----
-
-<!-- =========================
-     PHILOSOPHY
-========================= -->
-
-## 💭 Engineering Philosophy
-
-```text
-Build.
-   ↓
-Break.
-   ↓
-Understand.
-   ↓
-Improve.
-   ↓
-Repeat.
-```
-
----
-
-<!-- =========================
-     CONNECT
-========================= -->
-
-## 🤝 Let's Connect
-
-<p align="center">
-
-<a href="https://github.com/DishitaRathore">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-</p>
-
----
-
-<p align="center">
-  <i>Thanks for stopping by ✨</i>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=DishitaRathore&label=Profile%20Views&color=A78BFA&style=flat" alt="Profile views"/>
+  <i>Always curious. Always building.</i>
 </p>
 
 
