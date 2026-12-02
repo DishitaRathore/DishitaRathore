@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Dishita Rathore"/>
+  <img
+    src="./assets/banner.gif"
+    width="100%"
+    alt="Dishita Rathore - AI/ML Developer"
+  />
 </p>
 
 <p align="center">
@@ -34,11 +38,22 @@ understanding the fundamentals behind the technology I use.**
 
 ---
 
-## What I've Built
-
 <table>
 <tr>
-<td width="50%" valign="top">
+<td>
+
+## What I've Built
+
+Projects I've built while learning,
+experimenting, and teaching machines new tricks.
+
+</td>
+
+<td width="180">
+<img src="./assets/cute-ai.gif" width="160" alt="Cute AI robot"/>
+</td>
+</tr>
+</table>
 
 ### 🧠 Mini GPT From Scratch
 
@@ -101,21 +116,6 @@ A software application designed to simplify and organize campus-related workflow
 </td>
 </tr>
 
-
-<td width="50%" valign="top">
-
-### 💳 Credit Card Fraud Detection
-
-Machine learning project focused on identifying potentially fraudulent transactions.
-
-**Tech:** Python · Machine Learning · Data Analysis
-
-**[View Repository →](https://github.com/DishitaRathore/credit-card-fraud-xgboost)**
-
-</td>
-</tr>
-
-</table>
 
 ## Technical Skills
 
