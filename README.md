@@ -36,97 +36,103 @@ understanding the fundamentals behind the technology I use.**
 
 ## What I've Built
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### 🧠 Mini GPT From Scratch
 
-A small GPT-style language model built to understand how modern
-language models work internally.
+A small GPT-style language model built to understand how modern language models work internally.
 
-**Technologies:** `Python` `PyTorch` `Transformers`
+**Tech:** Python · PyTorch · Transformers
 
-**Highlights**
 - Tokenization
-- Token embeddings
 - Self-attention
 - Multi-head attention
 - Causal masking
 - Transformer blocks
-- Autoregressive text generation
+- Text generation
 
 **[View Repository →](https://github.com/DishitaRathore/mini-gpt-from-scratch)**
 
----
+</td>
+
+<td width="50%" valign="top">
 
 ### 🦾 Human Fall Detection
 
-A computer vision and deep learning project designed to identify
-whether a person is falling or performing a normal daily activity.
+A computer vision and deep learning system designed to identify whether a person is falling or performing a normal daily activity.
 
-**Technologies:** `Python` `MediaPipe` `LSTM` `Computer Vision`
+**Tech:** Python · MediaPipe · LSTM · Computer Vision
+
+- Pose extraction
+- Feature extraction
+- Temporal modelling
+- Fall classification
 
 **[View Repository →](https://github.com/DishitaRathore/Human-Fall-Detection)**
 
----
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 ### 🎤 Voice Viva Coach
 
-An AI-oriented application designed to help students practice
-technical viva questions through an interactive voice-based system.
+An AI-oriented application designed to help students practice technical viva questions through an interactive voice-based system.
 
-**Focus:** `AI` `APIs` `Application Development`
+**Tech:** Python · AI · APIs · Application Development
 
 **[View Repository →](https://github.com/DishitaRathore/adaptive-viva-coach)**
 
----
+</td>
+
+<td width="50%" valign="top">
 
 ### 🎓 CampusFlow
 
-A software application designed to simplify and organize
-campus-related workflows.
+A software application designed to simplify and organize campus-related workflows.
 
-**Focus:** `Backend Development` `APIs` `Software Architecture`
+**Tech:** Backend Development · APIs · Software Architecture
 
 **[View Repository →](https://github.com/DishitaRathore/CampusAI)**
 
----
+</td>
+</tr>
 
+
+<td width="50%" valign="top">
+
+### 💳 Credit Card Fraud Detection
+
+Machine learning project focused on identifying potentially fraudulent transactions.
+
+**Tech:** Python · Machine Learning · Data Analysis
+
+**[View Repository →](https://github.com/DishitaRathore/credit-card-fraud-xgboost)**
+
+</td>
+</tr>
+
+</table>
 
 ## Technical Skills
 
-### Programming Languages
+| Category | Technologies |
+|----------|--------------|
+| **Languages** | Python \| Java \| C++ \| SQL |
+| **Machine Learning** | Scikit-learn \| Pandas \| NumPy |
+| **Deep Learning** | PyTorch \| TensorFlow \| Keras |
+| **Computer Vision** | OpenCV \| MediaPipe \| CNN \| LSTM |
+| **Generative AI** | Transformers \| Attention Mechanisms \| LLMs |
+| **Backend & Development** | FastAPI \| Flask \| MySQL \| REST APIs |
+| **Tools** | Git \| GitHub \| VS Code |
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp" height="45" alt="Python Java C++"/>
-</p>
 
-### AI / Machine Learning
 
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" height="45" alt="PyTorch TensorFlow OpenCV"/>
-</p>
 
-<p>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="Scikit Learn"/>
-  <img src="https://img.shields.io/badge/MediaPipe-4285F4?style=flat-square&logo=google&logoColor=white" alt="MediaPipe"/>
-</p>
-
-### Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,git,github,vscode" height="45" alt="FastAPI Flask MySQL Git GitHub VS Code"/>
-</p>
-
----
-
-<p align="center">
-  <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+%7C+Learning+%7C+Experimenting+%7C+Improving"
-    alt="Animated tagline"
-  />
-</p>
-
-<p align="center">
-  <i>Always curious. Always building.</i>
-</p>
 
 
 <!--
