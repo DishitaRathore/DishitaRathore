@@ -230,14 +230,6 @@ campus-related workflows.
 ---
 
 
-<!-- =========================
-     FOOTER ANIMATION
-========================= -->
-
-<p align="center">
-  <i>A teacher to machines, a student of everything else. ✦</i>
-</p>
-
 
 
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+%7C+Learning+%7C+Experimenting+%7C+Improving"
