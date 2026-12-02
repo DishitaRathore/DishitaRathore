@@ -1,24 +1,50 @@
+<!-- =========================
+     BANNER
+========================= -->
+
 <p align="center">
   <img
     src="./assets/banner.svg"
     width="100%"
-    alt="Dishita Rathore - AI/ML Developer"
+    alt="Dishita Rathore"
   />
 </p>
 
 <p align="center">
+
   <a href="mailto:dishita.rathore04@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+    <img
+      src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"
+      alt="Email"
+    />
   </a>
+
   <a href="https://www.linkedin.com/in/dishita-rathore-264205293/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img
+      src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"
+      alt="LinkedIn"
+    />
   </a>
+
   <a href="https://github.com/DishitaRathore">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+    <img
+      src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"
+      alt="GitHub"
+    />
   </a>
+
 </p>
 
 ---
+
+<!-- =========================
+     ABOUT ME
+========================= -->
+
+<table>
+<tr>
+
+<td width="68%" valign="middle">
 
 ## About Me
 
@@ -36,23 +62,67 @@ machine learning with real-world applications.
 I learn best by **building things from scratch, experimenting, and
 understanding the fundamentals behind the technology I use.**
 
+</td>
+
+<td width="32%" align="center" valign="middle">
+
+<img
+  src="./assets/about.gif"
+  width="190"
+  alt="Cute coding animation"
+/>
+
+</td>
+
+</tr>
+</table>
+
 ---
 
+<!-- =========================
+     WHAT I'VE BUILT
+========================= -->
+
+<table>
+<tr>
+
+<td width="70%" valign="middle">
+
 ## What I've Built
+
+Projects I've built while learning,
+experimenting, and teaching machines new tricks.
+
+</td>
+
+<td width="30%" align="center" valign="middle">
+
+<img
+  src="./assets/projects.gif"
+  width="150"
+  alt="Cute coding animation"
+/>
+
+</td>
+
+</tr>
+</table>
+
 
 <table>
 <tr>
 
 <td width="50%" valign="top">
 
-
 ### 🧠 Mini GPT From Scratch
 
-A small GPT-style language model built to understand how modern language models work internally.
+A small GPT-style language model built to understand how modern
+language models work internally.
 
 **Tech:** Python · PyTorch · Transformers
 
 - Tokenization
+- Token embeddings
 - Self-attention
 - Multi-head attention
 - Causal masking
@@ -67,7 +137,8 @@ A small GPT-style language model built to understand how modern language models 
 
 ### 🦾 Human Fall Detection
 
-A computer vision and deep learning system designed to identify whether a person is falling or performing a normal daily activity.
+A computer vision and deep learning system designed to identify
+whether a person is falling or performing a normal daily activity.
 
 **Tech:** Python · MediaPipe · LSTM · Computer Vision
 
@@ -79,14 +150,17 @@ A computer vision and deep learning system designed to identify whether a person
 **[View Repository →](https://github.com/DishitaRathore/Human-Fall-Detection)**
 
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%" valign="top">
 
 ### 🎤 Voice Viva Coach
 
-An AI-oriented application designed to help students practice technical viva questions through an interactive voice-based system.
+An AI-oriented application designed to help students practice
+technical viva questions through an interactive voice-based system.
 
 **Tech:** Python · AI · APIs · Application Development
 
@@ -98,28 +172,78 @@ An AI-oriented application designed to help students practice technical viva que
 
 ### 🎓 CampusFlow
 
-A software application designed to simplify and organize campus-related workflows.
+A software application designed to simplify and organize
+campus-related workflows.
 
 **Tech:** Backend Development · APIs · Software Architecture
 
 **[View Repository →](https://github.com/DishitaRathore/CampusAI)**
 
 </td>
-</tr>
 
+</tr>
+</table>
+
+---
+
+<!-- =========================
+     TECHNICAL SKILLS
+========================= -->
+
+<table>
+<tr>
+
+<td width="72%" valign="middle">
 
 ## Technical Skills
 
-| Category | Technologies |
-|----------|--------------|
-| **Languages** | Python \| Java \| C++ \| SQL |
-| **Machine Learning** | Scikit-learn \| Pandas \| NumPy |
-| **Deep Learning** | PyTorch \| TensorFlow \| Keras |
-| **Computer Vision** | OpenCV \| MediaPipe \| CNN \| LSTM |
-| **Generative AI** | Transformers \| Attention Mechanisms \| LLMs |
-| **Backend & Development** | FastAPI \| Flask \| MySQL \| REST APIs |
-| **Tools** | Git \| GitHub \| VS Code |
+**Languages:** Python | Java | C++ | SQL
 
+**Machine Learning:** Scikit-learn | Pandas | NumPy
+
+**Deep Learning:** PyTorch | TensorFlow | Keras
+
+**Computer Vision:** OpenCV | MediaPipe | CNN | LSTM
+
+**Generative AI:** Transformers | Attention Mechanisms | LLMs
+
+**Backend & Development:** FastAPI | Flask | MySQL | REST APIs
+
+**Tools:** Git | GitHub | VS Code
+
+</td>
+
+<td width="28%" align="center" valign="middle">
+
+<img
+  src="./assets/skills.gif"
+  width="220"
+  alt="Cute developer animation"
+/>
+
+</td>
+
+</tr>
+</table>
+
+---
+
+<!-- =========================
+     FOOTER ANIMATION
+========================= -->
+
+<p align="center">
+
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+%7C+Learning+%7C+Experimenting+%7C+Improving"
+    alt="Animated tagline"
+  />
+
+</p>
+
+<p align="center">
+  <i>A teacher to machines, a student of everything else. ✦</i>
+</p>
 
 
 
