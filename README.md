@@ -128,7 +128,7 @@ understanding the fundamentals behind the technology I use.**
 <table>
 <tr>
 
-<td width="70%" valign="middle">
+<td width="72%" valign="middle" style="padding: 30px;">
 
 ## What I've Built
 
@@ -137,12 +137,13 @@ experimenting, and teaching machines new tricks.
 
 </td>
 
-<td width="30%" align="center" valign="middle">
+<td width="28%" align="center" valign="middle" style="padding: 0;">
 
 <img
   src="./assets/projects.gif"
-  width="150"
+  width="100%"
   alt="Cute coding animation"
+  style="display: block; width: 100%; height: auto; margin: 0;"
 />
 
 </td>
@@ -232,15 +233,6 @@ campus-related workflows.
 <!-- =========================
      FOOTER ANIMATION
 ========================= -->
-
-<p align="center">
-
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+%7C+Learning+%7C+Experimenting+%7C+Improving"
-    alt="Animated tagline"
-  />
-
-</p>
 
 <p align="center">
   <i>A teacher to machines, a student of everything else. ✦</i>
