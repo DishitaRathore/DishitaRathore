@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="./assets/banner.gif"
+    src="./assets/banner.svg"
     width="100%"
     alt="Dishita Rathore - AI/ML Developer"
   />
@@ -38,22 +38,13 @@ understanding the fundamentals behind the technology I use.**
 
 ---
 
-<table>
-<tr>
-<td>
-
 ## What I've Built
 
-Projects I've built while learning,
-experimenting, and teaching machines new tricks.
+<table>
+<tr>
 
-</td>
+<td width="50%" valign="top">
 
-<td width="180">
-<img src="./assets/cute-ai.gif" width="160" alt="Cute AI robot"/>
-</td>
-</tr>
-</table>
 
 ### 🧠 Mini GPT From Scratch
 
