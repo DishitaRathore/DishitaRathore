@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:dishita.rathore04@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
+  <a href="https://www.linkedin.com/in/dishita-rathore-264205293/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/DishitaRathore">
@@ -74,7 +74,7 @@ technical viva questions through an interactive voice-based system.
 
 **Focus:** `AI` `APIs` `Application Development`
 
-**[View Repository →](YOUR_VOICE_VIVA_REPOSITORY_URL)**
+**[View Repository →](https://github.com/DishitaRathore/adaptive-viva-coach)**
 
 ---
 
@@ -85,20 +85,10 @@ campus-related workflows.
 
 **Focus:** `Backend Development` `APIs` `Software Architecture`
 
-**[View Repository →](YOUR_CAMPUSFLOW_REPOSITORY_URL)**
+**[View Repository →](https://github.com/DishitaRathore/CampusAI)**
 
 ---
 
-### 🐾 Wildlife Classification
-
-A deep learning project for classifying wildlife from video using
-spatial and temporal features.
-
-**Technologies:** `CNN` `LSTM` `Computer Vision` `Deep Learning`
-
-**[View Repository →](YOUR_WILDLIFE_REPOSITORY_URL)**
-
----
 
 ## Technical Skills
 
