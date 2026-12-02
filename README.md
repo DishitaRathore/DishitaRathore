@@ -78,6 +78,47 @@ understanding the fundamentals behind the technology I use.**
 </table>
 
 ---
+<!-- =========================
+     TECHNICAL SKILLS
+========================= -->
+
+<table>
+<tr>
+
+<td width="72%" valign="middle">
+
+## Technical Skills
+
+**Languages:** Python | Java | C++ | SQL
+
+**Machine Learning:** Scikit-learn | Pandas | NumPy
+
+**Deep Learning:** PyTorch | TensorFlow | Keras
+
+**Computer Vision:** OpenCV | MediaPipe | CNN | LSTM
+
+**Generative AI:** Transformers | Attention Mechanisms | LLMs
+
+**Backend & Development:** FastAPI | Flask | MySQL | REST APIs
+
+**Tools:** Git | GitHub | VS Code
+
+</td>
+
+<td width="28%" align="center" valign="middle">
+
+<img
+  src="./assets/skills.gif"
+  width="220"
+  alt="Cute developer animation"
+/>
+
+</td>
+
+</tr>
+</table>
+
+---
 
 <!-- =========================
      WHAT I'VE BUILT
@@ -186,47 +227,6 @@ campus-related workflows.
 
 ---
 
-<!-- =========================
-     TECHNICAL SKILLS
-========================= -->
-
-<table>
-<tr>
-
-<td width="72%" valign="middle">
-
-## Technical Skills
-
-**Languages:** Python | Java | C++ | SQL
-
-**Machine Learning:** Scikit-learn | Pandas | NumPy
-
-**Deep Learning:** PyTorch | TensorFlow | Keras
-
-**Computer Vision:** OpenCV | MediaPipe | CNN | LSTM
-
-**Generative AI:** Transformers | Attention Mechanisms | LLMs
-
-**Backend & Development:** FastAPI | Flask | MySQL | REST APIs
-
-**Tools:** Git | GitHub | VS Code
-
-</td>
-
-<td width="28%" align="center" valign="middle">
-
-<img
-  src="./assets/skills.gif"
-  width="220"
-  alt="Cute developer animation"
-/>
-
-</td>
-
-</tr>
-</table>
-
----
 
 <!-- =========================
      FOOTER ANIMATION
